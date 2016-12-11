@@ -7,7 +7,7 @@ Running the application.
 * Tilt your phone and see the magic. 😈 
 
 ### Side Quests
-* The project files are in the Bluetooth Remote folder.
+* The project files are in the Phone Mouse folder.
 * Acceleration Explorer is used to test the efficiency of the different filters.
 * Accelerometer Play is the app used to visualize the filter as a ball.
 * Example Accelerometer is the textual display app with the mean filter.
