@@ -6,4 +6,4 @@
 
 ## Contact
 
-If you face any issues or have any queries, please post it in the Issues. 
+If you face any issues or have any queries, please post it in the Issues or send us an email. 
